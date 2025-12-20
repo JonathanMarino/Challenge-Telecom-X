@@ -42,10 +42,16 @@ Además, se trataron y eliminaron valores nulos, se renombraron columnas y se es
 
 ### 2. Análisis exploratorio de datos (EDA)
 Se aplicaron distintos métodos para analizar la distribución de las variables y se calcularon y visualizaron las tasas de abandono bajo diferentes supuestos. Asimismo, se realizaron comparaciones entre variables mediante tablas resumen.
+![image alt](https://github.com/JonathanMarino/Challenge-Telecom-X/blob/8de1f2c650e1e052e4032e07cc387410bad0fe12/images/tasas_abandono_cat.png)
+
+![image alt](https://github.com/JonathanMarino/Challenge-Telecom-X/blob/8de1f2c650e1e052e4032e07cc387410bad0fe12/images/boxplots_var_num.png)
 
 Se utilizó un **mapa de calor** para visualizar las correlaciones entre la variable *Abandono* y el resto de las variables numéricas y binarias. Además, se determinó el perfil de los clientes que continúan y de aquellos que abandonan la empresa a partir del análisis de sus preferencias, meses de permanencia y gasto acumulado.
 
+![image alt](https://github.com/JonathanMarino/Challenge-Telecom-X/blob/8de1f2c650e1e052e4032e07cc387410bad0fe12/images/correlacion_variables.png)
+
 Por último, mediante **gráficos de líneas**, se presentó la evolución de variables clave en función de los meses de permanencia de los clientes.
+![image alt](https://github.com/JonathanMarino/Challenge-Telecom-X/blob/8de1f2c650e1e052e4032e07cc387410bad0fe12/images/evo_cargo_mensual.png)
 
 ### 3. Conclusiones e insights
 En esta sección se presentan las principales conclusiones derivadas del análisis de las variables categóricas, los servicios contratados, el tiempo de permanencia y los cargos asociados a los clientes. A partir de estos análisis, se identificaron patrones claros de comportamiento y se definieron los perfiles del **cliente que abandona** y del **cliente que continúa** en la empresa.
